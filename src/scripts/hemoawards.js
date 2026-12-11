@@ -55,7 +55,7 @@ const T = C.length + 2;
           lock(1.0);
         } else if (MODO_RAPIDO) {
           // TEMPORAL: muestra al ganador de inmediato y sin animaciones.
-          sc(`<div class="tag">${e} ${t}</div><img class="ph big" src="${foto(n[win[i]])}" alt=""><div class="winner-name gold">${n[win[i]]}</div><p class="sub">${s}</p>`);
+          sc(`<div class="tag">${e} ${t}</div><img class="ph big" src="${foto(n[win[i]])}" alt=""><div class="winner-name gold">${n[win[i]]}</div>`);
           hint.textContent = 'ESPACIO PARA CONTINUAR';
           lock(.3);
         } else {
@@ -66,7 +66,7 @@ const T = C.length + 2;
           lock(4.4);
           revealCall = gsap.delayedCall(2.4, () => {
             revealCall = null;
-            sc(`<div class="tag">${e} ${t}</div><img class="ph big" src="${foto(n[win[i]])}" alt=""><div class="winner-name gold">${n[win[i]]}</div><p class="sub">${s}</p><div id="medal"><svg viewBox='0 0 200 260'><defs><linearGradient id='mg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#fff3b0'/><stop offset='.5' stop-color='#d4af37'/><stop offset='1' stop-color='#7a5c10'/></linearGradient></defs><path d='M66 0h68l8 122h-84z' fill='#b3202a'/><path d='M86 0h6l2 122h-8zM108 0h6l4 122h-8z' fill='#fff'/><polygon points='100,90 118.8,144.1 176.1,145.3 130.4,179.9 147,234.7 100,202 53,234.7 69.6,179.9 23.9,145.3 81.2,144.1' fill='url(#mg)' stroke='#f6e27a' stroke-width='2'/><text x='100' y='178' text-anchor='middle' font-family='DM Serif Display,serif' font-size='17' fill='#2a1d05'>WINNER</text></svg></div>`);
+            sc(`<div class="tag">${e} ${t}</div><img class="ph big" src="${foto(n[win[i]])}" alt=""><div class="winner-name gold">${n[win[i]]}</div><div id="medal"><svg viewBox='0 0 200 260'><defs><linearGradient id='mg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#fff3b0'/><stop offset='.5' stop-color='#d4af37'/><stop offset='1' stop-color='#7a5c10'/></linearGradient></defs><path d='M66 0h68l8 122h-84z' fill='#b3202a'/><path d='M86 0h6l2 122h-8zM108 0h6l4 122h-8z' fill='#fff'/><polygon points='100,90 118.8,144.1 176.1,145.3 130.4,179.9 147,234.7 100,202 53,234.7 69.6,179.9 23.9,145.3 81.2,144.1' fill='url(#mg)' stroke='#f6e27a' stroke-width='2'/><text x='100' y='178' text-anchor='middle' font-family='DM Serif Display,serif' font-size='17' fill='#2a1d05'>WINNER</text></svg></div>`);
             gsap.from('#stage>*:not(#medal)', { y: 18, stagger: .12, duration: .45, ease: 'elastic.out(1,.6)' });
             gsap.fromTo('#medal', { y: -320 }, { y: 0, duration: 1.5, ease: 'bounce.out', delay: .2 });
             gsap.to('#medal', { rotation: 5, transformOrigin: '50% 0', repeat: -1, yoyo: true, duration: 2.2, ease: 'sine.inOut', delay: 1.8 });
