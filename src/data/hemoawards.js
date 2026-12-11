@@ -1,0 +1,277 @@
+export const C = [
+  [
+    "🐭",
+    "Premio Pikachu",
+    "El que no evoluciona",
+    "Tiene potencial, energía y oportunidades, pero sigue en la misma versión desde hace cinco años.",
+    [
+      "Oscar Leonardo Jaimes Valdivieso",
+      "Monica Milena Rodriguez Canchilla",
+      "Maria Paula Toloza",
+    ],
+  ],
+  [
+    "🎩",
+    "Premio Houdini",
+    "El desaparecido",
+    "Cuando hay trabajo, reuniones o responsabilidades, desarrolla una capacidad sobrenatural para desaparecer. Nadie sabe cómo lo hace.",
+    [
+      "Gustavo Serrato Gutierrez",
+      "Omar Alberto Angarita Navarro",
+      "Diego Andres Carvajal",
+      "Carlos Alberto Quiroz",
+    ],
+  ],
+  [
+    "🐟",
+    "Premio Dory",
+    "Memoria de pez",
+    "Le explican, le escriben, le mandan al correo y le recuerdan por WhatsApp, pero al día siguiente vuelve a preguntar lo mismo.",
+    [
+      "Luis Javier Camacho Zambrano",
+      "Brayan Sneyder Calderon",
+      "Justo Jose Santiago",
+      "Mayra Gomez Santo",
+    ],
+  ],
+  [
+    "🦸",
+    "Premio Superman",
+    "Siempre disponible",
+    "Siempre puede con todo y aparentemente no necesita dormir.",
+    [
+      "Libardo Augusto Medina",
+      "Luz Dary Guerrero Aguilar",
+      "Gloria Ines Rodriguez Caceres",
+      "Cesar Orlando Breton",
+    ],
+  ],
+  [
+    "🍝",
+    "Premio Garfield",
+    "El gourmet del turno",
+    "Su relación con el trabajo es directamente proporcional a la proximidad del almuerzo.",
+    [
+      "Nelly Esperanza Duran",
+      "Fredy Lopez",
+      "Angie Cristina Duarte",
+      "Johan Sneyder Garcia",
+      "Laura Vera",
+    ],
+  ],
+  [
+    "🔍",
+    "Premio Sherlock Holmes",
+    "El investigador privado",
+    "Pregunta todo y no deja pasar ningún detalle.",
+    [
+      "Karen Dayana Suarez Correa",
+      "Boris Hernandez",
+      "Blanca Cecilia Torres",
+      "Kimberly Castillo",
+    ],
+  ],
+  [
+    "⚡",
+    "Premio Flash",
+    "El velocista",
+    "Hace todo corriendo, trabaja corriendo y se va corriendo.",
+    [
+      "Laura Natalia Mora Rey",
+      "Juan Jose Bermudez Echeverry",
+      "Yeisi Albaran Gamboa",
+      "Laura Marcela Silva Tamayo",
+    ],
+  ],
+  [
+    "🤖",
+    "Premio Terminator",
+    "Imparable",
+    "No importa la hora, el cansancio o la complejidad del caso: sigue trabajando sin detenerse.",
+    [
+      "Mateo Aranzazu",
+      "Alicia Maria Garcia Rojas",
+      "Denise Johanna Suarez Ruiz",
+      "Andrea Vanessa Aparicio",
+    ],
+  ],
+  [
+    "🚢",
+    "Premio Titanic",
+    "El hundimiento anunciado",
+    "Cada proyecto que lidera empieza con entusiasmo, ilusión y grandes expectativas, y termina buscando un bote salvavidas.",
+    [
+      "Jennifer Fonseca Mariño",
+      "Tamar Gorgadze",
+      "Claudia Patricia Valdivieso",
+      "Manuela Garcia",
+    ],
+  ],
+  [
+    "🤥",
+    "Premio Pinocho",
+    "El rey de las historias",
+    "Cada relato es mejor que el anterior (y menos verificable).",
+    [
+      "Isabel Fernanda Rojas Mantilla",
+      "Luis Miguel Sarmiento",
+      "Alexandra Tabares",
+      "Eliana Sinning",
+    ],
+  ],
+  [
+    "🚀",
+    "Premio NASA",
+    "Proyectos extraordinarios",
+    "Vive pensando en proyectos extraordinarios, pero aterrizar las ideas es otra cosa.",
+    [
+      "Angie Paola Vera Suarez",
+      "Jose Federico Saaibi",
+      "Danilo Pedraza",
+      "Maria Catalina Vasco",
+    ],
+  ],
+  [
+    "📶",
+    "Premio WIFI",
+    "Conectado con todos",
+    "Se conecta con todo el mundo y sabe absolutamente todos los chismes.",
+    [
+      "Sergio Humberto Vasquez",
+      "Kathleen Zulay Gomez",
+      "Steisy Yessenia Sanchez Guerrero",
+      "Marlyn Yurley Rodriguez",
+    ],
+  ],
+  [
+    "🧽",
+    "Premio Calamardo",
+    "Orden estricto",
+    "Todo lo quiere estrictamente organizado y no tolera el desorden.",
+    [
+      "Neida Liseth Ramirez",
+      "Kelly Johana Cardenas",
+      "Deinna Carolina Uribe Caceres",
+      "Diana Cardenas",
+    ],
+  ],
+  [
+    "📜",
+    "Premio Nobel de la Excusa",
+    "Justificación perfecta",
+    "Siempre tiene una justificación perfectamente elaborada.",
+    [
+      "Lisbeth Loriana Ortega Gamboa",
+      "Laura Melisa Parra Rodriguez",
+      "Yenifer Gomez Mendoza",
+    ],
+  ],
+];
+
+export const GANADORES = {
+  1: "Monica Milena Rodriguez Canchilla",
+  2: "Gustavo Serrato Gutierrez",
+  3: "Luis Javier Camacho Zambrano",
+  4: "Libardo Augusto Medina",
+  5: "Fredy Lopez",
+  6: "Karen Dayana Suarez Correa",
+  7: "Juan Jose Bermudez Echeverry",
+  8: "Mateo Aranzazu",
+  9: "Jennifer Fonseca Mariño",
+  10: "Isabel Fernanda Rojas Mantilla",
+  11: "Angie Paola Vera Suarez",
+  12: "Sergio Humberto Vasquez",
+  13: "Diana Cardenas",
+  14: "Yenifer Gomez Mendoza",
+};
+
+// Foto temporal (silueta) para los nominados que todavía no tienen foto real.
+export const PHOTO =
+  "data:image/svg+xml," +
+  encodeURIComponent(
+    "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#f6e27a'/><stop offset='1' stop-color='#8a6d1a'/></linearGradient></defs><rect width='200' height='200' fill='#221a0c'/><circle cx='100' cy='78' r='38' fill='url(#g)'/><path d='M28 200c0-46 32-74 72-74s72 28 72 74z' fill='url(#g)'/></svg>",
+  );
+
+// Listado completo de nominados (55).
+// - Con foto real: ruta en public/img (se sirve como /img/...).
+// - Foto temporal: PHOTO (silueta). Reemplaza PHOTO por la ruta real cuando la tengas.
+export const FOTOS = {
+  // ── Con foto real ──
+  "Monica Milena Rodriguez Canchilla": "/img/Monica.jpeg",
+  "Oscar Leonardo Jaimes Valdivieso": "/img/Oscar.jpeg",
+  "Gustavo Serrato Gutierrez": "/img/Gustavo.jpeg",
+  "Luis Javier Camacho Zambrano": "/img/LuisJavier.jpeg",
+  "Omar Alberto Angarita Navarro": "/img/Omar.jpeg",
+  "Diego Andres Carvajal": "/img/Diego.jpeg",
+  "Carlos Alberto Quiroz": "/img/CarlosQuiroz.jpeg",
+  "Brayan Sneyder Calderon": "/img/Brayan.jpeg",
+  "Justo Jose Santiago": "/img/Justo.jpeg",
+  "Mayra Gomez Santo": "/img/Mayra.jpeg",
+  "Libardo Augusto Medina": "/img/Libardo.jpeg",
+  "Luz Dary Guerrero Aguilar": "/img/Luzdary.jpeg",
+  "Gloria Ines Rodriguez Caceres": "/img/Gloria.jpeg",
+  "Cesar Orlando Breton": "/img/Cesar.jpeg",
+  "Nelly Esperanza Duran": "/img/Nelly.jpeg",
+  "Angie Cristina Duarte": "/img/AngieD.jpeg",
+  "Johan Sneyder Garcia": "/img/Jhoan.jpeg",
+  "Karen Dayana Suarez Correa": "/img/Karen.jpeg",
+  "Boris Hernandez": "/img/Boris.jpeg",
+  "Blanca Cecilia Torres": "/img/Blanca.jpeg",
+  "Kimberly Castillo": "/img/Kimberly.jpeg",
+  "Fredy Lopez": "/img/Fredy.jpeg",
+  "Angie Paola Vera Suarez": "/img/Angie.jpg",
+  "Laura Natalia Mora Rey": "/img/Lauranatalia.jpeg",
+  "Juan Jose Bermudez Echeverry": "/img/JuanJose.webp",
+  "Yeisi Albaran Gamboa": "/img/Yeisi.jpeg",
+  "Laura Marcela Silva Tamayo": "/img/LauraSilva.jpeg",
+  "Mateo Aranzazu": "/img/Mateo.jpeg",
+  "Alicia Maria Garcia Rojas": "/img/Alicia.jpeg",
+  "Andrea Vanessa Aparicio": "/img/Andrea.jpeg",
+  "Jennifer Fonseca Mariño": "/img/JenniferF.jpeg",
+  "Tamar Gorgadze": "/img/Tamar.jpeg",
+  "Claudia Patricia Valdivieso": "/img/Claudia.jpeg",
+  "Isabel Fernanda Rojas Mantilla": "/img/Isabel.jpeg",
+  "Luis Miguel Sarmiento": "/img/Miguel.jpeg",
+  "Alexandra Tabares": "/img/Alexandra.jpeg",
+  "Eliana Sinning": "/img/Eliana.jpeg",
+  "Laura Vera": "/img/LauraVera.jpeg",
+  "Denise Johanna Suarez Ruiz": "/img/Denise.jpeg",
+  "Jose Federico Saaibi": "/img/JoseFederico.jpeg",
+  "Danilo Pedraza": "/img/JoseDanilo.jpeg",
+  "Maria Catalina Vasco": "/img/MariaCatalina.jpeg",
+  "Sergio Humberto Vasquez": "/img/Sergio.jpeg",
+  "Steisy Yessenia Sanchez Guerrero": "/img/Steisy.jpeg",
+  "Marlyn Yurley Rodriguez": "/img/Marlyn.jpeg",
+  "Kathleen Zulay Gomez": "/img/Zulay.jpeg",
+  "Neida Liseth Ramirez": "/img/Neida.jpeg",
+  "Deinna Carolina Uribe Caceres": "/img/Deina.jpeg",
+  "Laura Melisa Parra Rodriguez": "/img/LauraMelisa.jpeg",
+  "Yenifer Gomez Mendoza": "/img/Yenifer.jpeg",
+
+  // ── Foto temporal (sin foto real todavía) ──
+  "Maria Paula Toloza ": "img/MariaPaula.jpeg",
+  "Manuela Garcia": "img/Manuela.jpeg",
+  "Kelly Johana Cardenas": "img/Kelly.jpeg",
+  "Diana Cardenas": "img/Diana.jpeg",
+  "Lisbeth Loriana Ortega Gamboa": "img/Loriana.jpeg",
+};
+
+// Imagen personalizada por categoría (1 a 14).
+// Coloca el archivo en public/img y escribe la ruta, por ej. 1: "/img/cat-pikachu.jpg".
+// Si queda en null se muestra el emoji de la categoría.
+export const FOTOS_CATEGORIA = {
+  1: "/img/FOTOS_CATEGORIA/pikachu.png",
+  2: "/img/FOTOS_CATEGORIA/houdini.png",
+  3: "/img/FOTOS_CATEGORIA/dory.png",
+  4: "/img/FOTOS_CATEGORIA/superman.png",
+  5: "/img/FOTOS_CATEGORIA/garfield.jpg",
+  6: "/img/FOTOS_CATEGORIA/sherlock.png",
+  7: "/img/FOTOS_CATEGORIA/flash.png",
+  8: "/img/FOTOS_CATEGORIA/terminator.png",
+  9: "/img/FOTOS_CATEGORIA/titanic.png",
+  10: "/img/FOTOS_CATEGORIA/pinocho.png",
+  11: "/img/FOTOS_CATEGORIA/nasa.png",
+  12: "/img/FOTOS_CATEGORIA/wifi.png",
+  13: "/img/FOTOS_CATEGORIA/calamardo.webp",
+  14: "/img/FOTOS_CATEGORIA/excusas.png",
+};
